@@ -13,6 +13,7 @@ const randomArticleLink =
 
 const iframe = document.getElementById("WikiPage");
 let history = []
+let historyPos = -1
 
 async function RandomArticle() {
   const okBrutherimdone = await $.getJSON(randomArticleLink);
@@ -26,23 +27,29 @@ async function RandomArticle() {
 console.log(RandomArticle())
 
 async function NextPage() {
-  try {
-    const THElink = await RandomArticle()
-    //if that doesnt work, ima crash out
-    history.push(THElink)
-    console.log("The history (istole it from google) : " + history) //yeah im da evil hacker 
-    iframe.src = THElink 
-  } catch(evilbaderror) {
-    console.log("FUCK an error, AGAIN bro what am i doing for stoopid stuff")
-    console.log("heres that bad error :" + evilbaderror.name + ", " + evilbaderror.message)
-  }
+  if history[historyPos + 1] { //check if we already have an item in the history
+    historyPos = historyPos + 1 
+    iframe.src = history[historyPos]
+  } else {
+    try {
+      const THElink = await RandomArticle()
+      //if that doesnt work, ima crash out
+      history.push(THElink)
+      historyPos = historyPos + 1
+      console.log("The history (istole it from google) : " + history) //yeah im da evil hacker 
+      iframe.src = THElink 
+    } catch(evilbaderror) {
+      console.log("breh an error, AGAIN bro what am i doing for stoopid stuff")
+      console.log("heres that bad error :" + evilbaderror.name + ", " + evilbaderror.message)
+    }
+  } 
 }
 
 function PreviousPage() {
   if (history[history.length - 2]) {
-    const PreviousPage = history[history.length - 2]
+    const PreviousPage = history[history.length - 2] 
     iframe.src = PreviousPage
-    history.push(PreviousPage)
+    historyPos = historyPos - 1
   } else {
     alert("No")
   }
