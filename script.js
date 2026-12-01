@@ -17,24 +17,24 @@ let history = []
 async function RandomArticle() {
   const okBrutherimdone = await $.getJSON(randomArticleLink);
   
-  const fekuJSthatsBSHOOOOOOWHATACRAZYRHYME = Object.values(okBrutherimdone.query.pages)
+  const pages = Object.values(okBrutherimdone.query.pages)
   
-  const THEFUCKINGARTICLE = fekuJSthatsBSHOOOOOOWHATACRAZYRHYME[0]
+  const article = pages[0]
 
-  return THEFUCKINGARTICLE.fullurl
+  return article.fullurl
 }
 console.log(RandomArticle())
 
 async function NextPage() {
   try {
-    const finallythelinkisthereandidcthatmycodeisfingass = await RandomArticle()
+    const THElink = await RandomArticle()
     //if that doesnt work, ima crash out
-    history.push(finallythelinkisthereandidcthatmycodeisfingass)
-    console.log("The history (istole it from google) : " + history)
-    iframe.src = finallythelinkisthereandidcthatmycodeisfingass 
+    history.push(THElink)
+    console.log("The history (istole it from google) : " + history) //yeah im da evil hacker 
+    iframe.src = THElink 
   } catch(evilbaderror) {
-    console.log("FUCK an error, AGAIN bro what am i doing for shit")
-    console.log("heres that fucking error :" + evilbaderror.name + ", " + evilbaderror.message)
+    console.log("FUCK an error, AGAIN bro what am i doing for stoopid stuff")
+    console.log("heres that bad error :" + evilbaderror.name + ", " + evilbaderror.message)
   }
 }
 
