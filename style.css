@@ -1,0 +1,40 @@
+#ScrollFrame {
+  display: grid;
+  place-items: center;
+  row-gap: 20px;
+  width: 45vh;
+  height: 85vh;
+}
+
+#Title {
+  text-align: center;
+}
+
+.ScrollButton {
+  background-color: #433A3F;
+  display: grid;
+  align-items: center;
+  border-radius: 25px;
+  font-size: 25px;
+}
+
+.Frame {
+  margin-left: 6vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2vh;
+}
+
+.WikiPage {
+  width: 45vh;
+  height: 85vh;
+}
+
+body {
+  background-color: rgb(39, 47, 56);
+}
+
+#Title {
+  color: aliceblue;
+}
