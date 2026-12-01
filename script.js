@@ -27,7 +27,7 @@ async function RandomArticle() {
 console.log(RandomArticle())
 
 async function NextPage() {
-  if (history[historyPos + 1]) { //check if we already have an item in the history
+  if ( history[historyPos + 1] ) { //check if we already have an item in the history
     historyPos = historyPos + 1 
     iframe.src = history[historyPos]
   } else {
@@ -46,8 +46,8 @@ async function NextPage() {
 }
 
 function PreviousPage() {
-  if (history[history.length - 2]) {
-    const PreviousPage = history[history.length - 2] 
+  if (history[historyPos - 1) {
+    const PreviousPage = history[historyPos - 1] 
     iframe.src = PreviousPage
     historyPos = historyPos - 1
   } else {
