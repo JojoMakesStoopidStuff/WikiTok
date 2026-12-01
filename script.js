@@ -46,8 +46,8 @@ async function NextPage() {
 }
 
 function PreviousPage() {
-  if (history[historyPos - 1) {
-    const PreviousPage = history[historyPos - 1] 
+  if (history[historyPos - 1]) {
+    const PreviousPage = history[historyPos - 1]
     iframe.src = PreviousPage
     historyPos = historyPos - 1
   } else {
