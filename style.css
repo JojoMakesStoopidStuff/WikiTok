@@ -12,7 +12,7 @@
 
 #ScrollButtons {
   display: grid;
-  gap: 5vh;
+  gap: 2vh;
 }
 
 .ScrollButton {
