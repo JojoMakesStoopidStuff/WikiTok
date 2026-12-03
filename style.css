@@ -10,7 +10,7 @@
   text-align: center;
 }
 
-#ScrolllButtons {
+#ScrollButtons {
   display: grid;
   gap: 5vh;
 }
