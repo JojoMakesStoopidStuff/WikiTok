@@ -15,6 +15,10 @@ const iframe = document.getElementById("WikiPage");
 let history = []
 let historyPos = -1
 
+function init() {
+  NextPage()
+}
+
 async function RandomArticle() {
   const okBrutherimdone = await $.getJSON(randomArticleLink);
   
@@ -54,3 +58,5 @@ function PreviousPage() {
     alert("No")
   }
 }
+
+init()
