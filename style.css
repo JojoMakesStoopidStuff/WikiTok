@@ -10,6 +10,11 @@
   text-align: center;
 }
 
+#ScrolllButtons {
+  display: grid;
+  gap: 5vh;
+}
+
 .ScrollButton {
   background-color: #433A3F;
   display: grid;
