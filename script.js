@@ -16,7 +16,7 @@ let history = []
 let historyPos = -1
 
 function init() {
-  NextPage()
+  iframe.src = "assets/ScrollPrompt.GIF"
 }
 
 async function RandomArticle() {
