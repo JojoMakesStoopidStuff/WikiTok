@@ -12,7 +12,11 @@
 
 #ScrollButtons {
   display: grid;
+<<<<<<< HEAD
   row-gap: 1vh;
+=======
+  gap: 2vh;
+>>>>>>> origin
 }
 
 .ScrollButton {
