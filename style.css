@@ -10,9 +10,9 @@
   text-align: center;
 }
 
-#ScrolllButtons {
+#ScrollButtons {
   display: grid;
-  gap: 5vh;
+  row-gap: 1vh;
 }
 
 .ScrollButton {
@@ -24,7 +24,7 @@
 }
 
 .Frame {
-  margin-left: 6vh;
+  margin-left: 8vh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -33,7 +33,7 @@
 
 .WikiPage {
   width: 45vh;
-  height: 85vh;
+  height: 80vh;
 }
 
 body {
