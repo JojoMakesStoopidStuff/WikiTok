@@ -34,6 +34,7 @@ async function NextPage() {
   if ( history[historyPos + 1] ) { //check if we already have an item in the history
     historyPos = historyPos + 1 
     iframe.src = history[historyPos]
+    iframe.addEventListener("load", RemoveWikipediaStuffFromTheWikipediaPage())
   } else {
     try {
       const THElink = await RandomArticle()
@@ -42,6 +43,7 @@ async function NextPage() {
       historyPos = historyPos + 1
       console.log("The history (istole it from google) : " + history) //yeah im da evil hacker 
       iframe.src = THElink 
+      iframe.addEventListener("load", RemoveWikipediaStuffFromTheWikipediaPage())
     } catch(evilbaderror) {
       console.log("breh an error, AGAIN bro what am i doing for stoopid stuff")
       console.log("heres that bad error :" + evilbaderror.name + ", " + evilbaderror.message)
@@ -54,9 +56,15 @@ function PreviousPage() {
     const PreviousPage = history[historyPos - 1]
     iframe.src = PreviousPage
     historyPos = historyPos - 1
+    iframe.addEventListener("load", RemoveWikipediaStuffFromTheWikipediaPage())
   } else {
     alert("No")
   }
+}
+
+function RemoveWikipediaStuffFromTheWikipediaPage() {
+  sudo const pfffusefulluiisslop = iframe.contentWindow.document.getElementById("vector-main-menu-dropdown-checkbox")
+  pfffusefulluiisslop.remove()
 }
 
 init()
