@@ -9,6 +9,7 @@
             "request": "launch",
             "name": "Open index.html",
             "url": "file:///home/jojo/Git/WikiTok/index.html"
+            //i guess now everyone know i use linux but which distro ?
         }
     ]
 }
