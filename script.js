@@ -17,7 +17,7 @@ let historyPos = -1
 
 function init() {
   iframe.src = "assets/ScrollPrompt.GIF"
-  iframe.addEventListener("load", RemoveWikipediaStuffFromTheWikipediaPage())
+  //iframe.addEventListener("load", RemoveWikipediaStuffFromTheWikipediaPage) //i have failed to make this work (lowkey didnt try so hard)
 }
 
 async function RandomArticle() {
@@ -63,6 +63,10 @@ function PreviousPage() {
 function RemoveWikipediaStuffFromTheWikipediaPage() {
   const pfffusefulluiisslop = iframe.contentWindow.document.getElementById("vector-main-menu-dropdown-checkbox")
   pfffusefulluiisslop.remove()
+}
+
+function CopyLinkToClipboard() {
+  navigator.clipboard.writeText(history[historyPos]); 
 }
 
 init()

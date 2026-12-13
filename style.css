@@ -1,3 +1,16 @@
+@font-face {
+  font-family: "JetBrains Mono Nerd";
+  src: url("https://cdn.jsdelivr.net/gh/Nick2bad4u/nerd-fonts-woff2@main/fonts/woff2/JetBrainsMono/JetBrainsMonoNerdFont-Regular.woff2")
+    format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+html {
+  font-family: "JetBrains Mono Nerd", bold;
+}
+
 #ScrollFrame {
   display: grid;
   place-items: center;
@@ -10,7 +23,7 @@
   text-align: center;
 }
 
-#ScrollButtons {
+#Buttons {
   display: grid;
   row-gap: 1vh;
 }
@@ -20,7 +33,9 @@
   display: grid;
   align-items: center;
   border-radius: 25px;
-  font-size: 40px;
+  padding: 2vh;
+  font-size: 30px;
+  font-family: "JetBrains Mono Nerd", bold;
 }
 
 .Frame {
