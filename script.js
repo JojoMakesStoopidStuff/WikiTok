@@ -69,12 +69,16 @@ function CopyLinkToClipboard() {
   if (history[historyPos] != null) {
     navigator.clipboard.writeText(history[historyPos]); 
     alert("Copied link to clipboard ! :) (" + history[historyPos] + ")")
+  } else {
+    alert("are you stoopid ?")
   }
 }
 
 function OpenWikipediaPage() {
   if (history[historyPos] != null) {
     window.open(history[historyPos])
+  } else {
+    alert("are you stoopid ?")
   }
 }
 
