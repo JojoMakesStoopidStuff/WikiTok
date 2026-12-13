@@ -20,7 +20,7 @@ function init() {
   //iframe.addEventListener("load", RemoveWikipediaStuffFromTheWikipediaPage) //i have failed to make this work (lowkey didnt try so hard)
 }
 
-async function RandomArticle() {
+async function RandomArticle() { //probably the worst possible way of doing that but idc
   const okBrutherimdone = await $.getJSON(randomArticleLink);
   
   const pages = Object.values(okBrutherimdone.query.pages)
@@ -31,7 +31,7 @@ async function RandomArticle() {
 }
 console.log(RandomArticle())
 
-async function NextPage() {
+async function NextPage() { //probably the worst possible way of doing that but idc v2
   if ( history[historyPos + 1] ) { //check if we already have an item in the history
     historyPos = historyPos + 1 
     iframe.src = history[historyPos]
@@ -50,23 +50,233 @@ async function NextPage() {
   } 
 }
 
-function PreviousPage() {
+function PreviousPage() {  //why am i even writing comments, i "work" alone ??
   if (history[historyPos - 1]) {
     const PreviousPage = history[historyPos - 1]
     iframe.src = PreviousPage
     historyPos = historyPos - 1
   } else {
-    alert("No")
+    alert("No") //No
   }
 }
 
-function RemoveWikipediaStuffFromTheWikipediaPage() {
-  const pfffusefulluiisslop = iframe.contentWindow.document.getElementById("vector-main-menu-dropdown-checkbox")
-  pfffusefulluiisslop.remove()
+function RemoveWikipediaStuffFromTheWikipediaPage() { //that sounds kinda stoopid, i mean my username is "JojoMakesStoopidStuff"
+  const pfffusefulluiisslop = iframe.contentWindow.document.getElementById("vector-main-menu-dropdown-checkbox") //i think even though its a good feature, i hate Same-Origin Policy
+  pfffusefulluiisslop.remove() //also its "pff usefull uis slop" 
 }
 
-function CopyLinkToClipboard() {
-  navigator.clipboard.writeText(history[historyPos]); 
+function CopyLinkToClipboard() { 
+  if (history[historyPos] != null) {
+    navigator.clipboard.writeText(history[historyPos]); 
+    alert("Copied link to clipboard ! :) (" + history[historyPos] + ")")
+  }
+}
+
+function OpenWikipediaPage() {
+  if (history[historyPos] != null) {
+    window.open(history[historyPos])
+  }
 }
 
 init()
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//super secret comment
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//mega super secret comment
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//super mega super secret comment
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//ok now stop going down
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//bro just stop pls
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//you just pressed shift g, am i right ? 
