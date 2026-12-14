@@ -1,5 +1,7 @@
 /// <reference types="jquery" />
-
+const ads = [
+  "assets/POOPcutad.mp4"
+]
 const randomArticleLink =   
   "https://en.wikipedia.org/w/api.php" +
   "?action=query" +
@@ -32,22 +34,31 @@ async function RandomArticle() { //probably the worst possible way of doing that
 console.log(RandomArticle())
 
 async function NextPage() { //probably the worst possible way of doing that but idc v2
-  if ( history[historyPos + 1] ) { //check if we already have an item in the history
-    historyPos = historyPos + 1 
-    iframe.src = history[historyPos]
+  const YeahIAddedAdsToWikiTok = getRandomInt(1,11)
+  if (YeahIAddedAdsToWikiTok == 1) {
+    const randomadsougetannoyed = ads[getRandomInt(0,ads.length)]
+    iframe.src = randomadsougetannoyed
+    history.push(randomadsougetannoyed)
+    historyPos = historyPos + 1    
   } else {
-    try {
-      const THElink = await RandomArticle()
-      //if that doesnt work, ima crash out
-      history.push(THElink)
-      historyPos = historyPos + 1
-      console.log("The history (istole it from google) : " + history) //yeah im da evil hacker 
-      iframe.src = THElink 
-    } catch(evilbaderror) {
-      console.log("breh an error, AGAIN bro what am i doing for stoopid stuff")
-      console.log("heres that bad error :" + evilbaderror.name + ", " + evilbaderror.message)
-    }
-  } 
+    if ( history[historyPos + 1] ) { //check if we already have an item in the history
+      historyPos = historyPos + 1 
+      iframe.src = history[historyPos]
+    } else {
+      try {
+        const THElink = await RandomArticle()
+        //if that doesnt work, ima crash out
+        history.push(THElink)
+        historyPos = historyPos + 1
+        console.log("The history (istole it from google) : " + history) //yeah im da evil hacker 
+        iframe.src = THElink 
+      } catch(evilbaderror) {
+        console.log("breh an error, AGAIN bro what am i doing for stoopid stuff")
+        console.log("heres that bad error :" + evilbaderror.name + ", " + evilbaderror.message)
+      }
+    } 
+  }
+  
 }
 
 function PreviousPage() {  //why am i even writing comments, i "work" alone ??
@@ -80,6 +91,14 @@ function OpenWikipediaPage() {
   } else {
     alert("are you stoopid ?")
   }
+}
+
+function getRandomInt(min, max) {
+  const plafondMinimum = Math.ceil(min);
+  const plancherMaximum = Math.floor(max);
+  return Math.floor(
+    Math.random() * (plancherMaximum - plafondMinimum) + plafondMinimum,
+  ); // Le maximum est exclusif et le minimum est inclusif
 }
 
 init()
