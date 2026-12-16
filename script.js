@@ -1,7 +1,8 @@
 /// <reference types="jquery" />
 const ads = [
   "assets/POOPcutad.mp4",
-  "assets/POOPcutad1.mp4"
+  "assets/POOPcutad1.mp4",
+  "assets/sltcfrankleboeuf.mp4"
 ]
 const randomArticleLink =   
   "https://en.wikipedia.org/w/api.php" +
