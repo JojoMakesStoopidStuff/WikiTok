@@ -25,6 +25,10 @@ let historyPos = -1
 function init() {
   iframe.src = "assets/ScrollPrompt.GIF"
   //iframe.addEventListener("load", RemoveWikipediaStuffFromTheWikipediaPage) //i have failed to make this work (lowkey didnt try so hard)
+  if (!confirm("By using this website, you agree to the fact that you brain is going to inevitably rot and that you will become a complete idiot. \n You are warned.")) { //now u are warned
+    alert("You choose to not become a complete idiot")
+    window.close()
+  }
 }
 
 async function RandomArticle() { //probably the worst possible way of doing that but idc
