@@ -25,11 +25,16 @@ let historyPos = -1
 function init() {
   iframe.src = "assets/ScrollPrompt.GIF"
   //iframe.addEventListener("load", RemoveWikipediaStuffFromTheWikipediaPage) //i have failed to make this work (lowkey didnt try so hard)
+  
+}
+
+window.addEventListener("load", () => {
   if (!confirm("By using this website, you agree to the fact that you brain is going to inevitably rot and that you will become a complete idiot. \n You are warned.")) { //now u are warned
     alert("You choose to not become a complete idiot")
-    window.close()
+    alert("just kidding you though i was going to leave you alone, you clicked this wikitok link, you ARE going to become completely stoopid")
+    location.href = "https://www.youtube.com/watch?v=QggNM3EuAMQ" //just kidding you though i was going to leave you alone, you clicked this wikitok link, you ARE going to become completely stoopid
   }
-}
+}, {once: true})
 
 async function RandomArticle() { //probably the worst possible way of doing that but idc
 
